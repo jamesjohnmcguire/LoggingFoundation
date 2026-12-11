@@ -235,7 +235,7 @@ internal sealed class DailyArchiveFileSink : ILogEventSink, IDisposable
 
 			if (suffix.Length > 0)
 			{
-				if (!suffix.StartsWith('_'))
+				if (!suffix.StartsWith('_', StringComparison.Ordinal))
 				{
 					continue;
 				}
